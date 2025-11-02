@@ -1,0 +1,17 @@
+{
+  "name": "merge-time-ranges",
+  "version": "1.0.0",
+  "description": "A Node.js module to merge time ranges with a threshold for gaps",
+  "main": "mergeTimeRanges.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "time",
+    "ranges",
+    "merge",
+    "intervals"
+  ],
+  "author": "",
+  "license": "ISC"
+}
